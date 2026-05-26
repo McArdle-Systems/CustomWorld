@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{6974383010001001}Missions/CustomWorld.conf"
+ Configurations {
+  BaseContainerResourceClass PC {
+  }
+  BaseContainerResourceClass XBOX_ONE : PC {
+  }
+  BaseContainerResourceClass XBOX_SERIES : PC {
+  }
+  BaseContainerResourceClass PS4 : PC {
+  }
+  BaseContainerResourceClass PS5 : PC {
+  }
+  BaseContainerResourceClass HEADLESS : PC {
+  }
+ }
+}

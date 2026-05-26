@@ -1,0 +1,3 @@
+SubScene {
+ Parent "{6CAA65B975DA9BA7}Worlds/CustomWorld_Base.ent"
+}

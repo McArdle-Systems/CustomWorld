@@ -1,0 +1,16 @@
+# Workbench-regenerated; rebuilt from .meta files on load
+resourceDatabase.rdb
+
+# Backup / temp files
+*.bak
+*.tmp
+*~
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

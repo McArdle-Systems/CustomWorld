@@ -1,8 +1,0 @@
-SCR_SpawnPoint : "{4FEA25583D0975F7}Prefabs/MP/Spawning/SpawnPoint_USSR.et" {
- coords 504.235 0 519.48
- angles 0 133.475 0
-}
-SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
- coords 519.997 0 502.682
- angles 0 -44.308 0
-}

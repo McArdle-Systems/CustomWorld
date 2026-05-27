@@ -3,7 +3,7 @@ GameProject {
  GUID "69743830798B54ED"
  TITLE "CustomWorld"
  Dependencies {
-  "58D0FB3206B6F859"
+  "58D0FB3206B6F859" "6682E3642651A616"
  }
  Configurations {
   GameProjectConfig PC {

@@ -1,0 +1,7 @@
+SatGenDescClass {
+ FileName "C:/Users/bluej/Documents/My Games/ArmaReforgerWorkbench/addons/cops-n-robbers-rp/Assets/Terrain/satmap_lush.png"
+ sRGBOutput 1
+ RenderRoads 1
+ Interpolation bilinear
+ RoadsAA "8x"
+}

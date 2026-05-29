@@ -1,0 +1,259 @@
+$grp SplineShapeEntity {
+ {
+  coords 500.251 0 520.901
+  Points {
+   ShapePoint "{697645EE34345903}" {
+    Position -38.024 0 23.508
+   }
+   ShapePoint "{697645EE343451BA}" {
+    Position -48.688 0 45.327
+   }
+   ShapePoint "{697645EE3AD185C7}" {
+    Position 14.377 0 94.437
+   }
+   ShapePoint "{697645EE3A2495D7}" {
+    Position 163.345 0 134.554
+   }
+   ShapePoint "{697645EE3F8FADA9}" {
+    Position 427.421 0 173.308
+   }
+   ShapePoint "{697645EE3F2213C1}" {
+    Position 464.383 0 397.885
+   }
+   ShapePoint "{697645EE3E6796BA}" {
+    Position 204.308 0 355.212
+   }
+   ShapePoint "{697645EE23E8BA0B}" {
+    Position -40.478 0 208.731
+   }
+   ShapePoint "{697645EE2BCA8651}" {
+    Position -10.889 0 81.08
+   }
+  }
+  {
+   RoadGeneratorEntity : "{723C2AAE6E9AD132}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_American_Asphalt_E_01.et" {
+    coords 0 0 0
+    {
+     RoadEntity {
+      ID "6682E367E4097757"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -38.024 0 23.508
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position -48.688 0 45.327
+       }
+       ShapePoint "{6976DD698D73CF4E}" {
+        Position 14.377 0 94.437
+       }
+       ShapePoint "{6976DD698D73CF03}" {
+        Position 163.345 0 134.554
+       }
+       ShapePoint "{6976DD698D73CFD3}" {
+        Position 427.421 0 173.308
+       }
+       ShapePoint "{6976DD698D73CFE2}" {
+        Position 464.383 0 397.885
+       }
+       ShapePoint "{6976DD698D73CFBE}" {
+        Position 204.308 0 355.212
+       }
+       ShapePoint "{6976DD698D73CE43}" {
+        Position -40.478 0 208.731
+       }
+       ShapePoint "{6976DD698D73CE1E}" {
+        Position -10.889 0 81.08
+       }
+      }
+      IsClosedSpline 0
+      Width 12
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 620.177 0 466.322
+  Points {
+   ShapePoint "{697645EE0EB91E9E}" {
+    Position 2.194 0 2.696
+   }
+   ShapePoint "{697645EE0EB91604}" {
+    Position 59.809 0 -18.368
+   }
+   ShapePoint "{697645EE0DBE3FB9}" {
+    Position 161.946 0 -50.898
+   }
+   ShapePoint "{697645EEF3D97C17}" {
+    Position 352.899 0 26.025
+   }
+   ShapePoint "{697645EEF2F7DBE9}" {
+    Position 296.641 0 217.496
+   }
+  }
+  {
+   RoadGeneratorEntity : "{723C2AAE6E9AD132}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_American_Asphalt_E_01.et" {
+    coords 0 0 0
+    {
+     RoadEntity {
+      ID "6682E367E4097757"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position 2.194 0 2.696
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position 59.809 0 -18.368
+       }
+       ShapePoint "{6976DD6E76CA6188}" {
+        Position 161.946 0 -50.898
+       }
+       ShapePoint "{6976DD6E76CA6048}" {
+        Position 352.899 0 26.025
+       }
+       ShapePoint "{6976DD6E76CA601B}" {
+        Position 296.641 0 217.496
+       }
+      }
+      IsClosedSpline 0
+      Width 12
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 576.015 0 429.805
+  Points {
+   ShapePoint "{6976DD6891C6A0D9}" {
+    Position 0 0 0
+   }
+   ShapePoint "{6976DD6891C6A62A}" {
+    Position 2.687 0 -12.058
+   }
+   ShapePoint "{6976DD689015CA65}" {
+    Position 6.601 0 -31.664
+   }
+   ShapePoint "{6976DD689672A92A}" {
+    Position 9.265 0 -79.356
+   }
+  }
+  {
+   RoadGeneratorEntity : "{B534228FA232C0A6}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_American_Asphalt_single_striped_Cracked_E_01.et" {
+    coords 0 0 0
+    {
+     RoadEntity {
+      ID "6686B6539AFA3DE4"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position 0 0 0
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position 2.687 0 -12.058
+       }
+       ShapePoint "{6976DD6E7A4E8E87}" {
+        Position 6.601 0 -31.664
+       }
+       ShapePoint "{6976DD6E7A4E8D41}" {
+        Position 9.265 0 -79.356
+       }
+      }
+      IsClosedSpline 0
+      Width 10
+     }
+    }
+   }
+  }
+ }
+ CircleRoad {
+  coords 594.407 0 548.613
+  angles 0 -121.617 0
+  Points {
+   ShapePoint "{69760D66281E7562}" {
+    Position -28.053 0 -2.055
+   }
+   ShapePoint "{69760D66281E4F29}" {
+    Position 7.945 0 -0.174
+   }
+   ShapePoint "{69760D6617607AC0}" {
+    Position 37.001 0 19.37
+   }
+   ShapePoint "{69760D6616A1F6B6}" {
+    Position 69.329 0 55.969
+   }
+   ShapePoint "{69760D66156E6451}" {
+    Position 67.502 0 106.025
+   }
+   ShapePoint "{69760D6614CDCB2C}" {
+    Position 45.241 0 136.997
+   }
+   ShapePoint "{69760D6614B3AE9B}" {
+    Position -1.455 0 159.443
+   }
+   ShapePoint "{69760D661BC5F7FE}" {
+    Position -51.838 0 134.942
+   }
+   ShapePoint "{69760D661AFBBBBE}" {
+    Position -90.48 0 81.968
+   }
+   ShapePoint "{69760D661A5D98AD}" {
+    Position -88.456 0 32.057
+   }
+   ShapePoint "{69760D661A21728E}" {
+    Position -60.014 0 2.087
+   }
+   ShapePoint "{69760D661968938D}" {
+    Position -17.417 0 -2.251
+   }
+  }
+  {
+   RoadGeneratorEntity : "{723C2AAE6E9AD132}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_American_Asphalt_E_01.et" {
+    coords 0 0 0
+    {
+     RoadEntity {
+      ID "6682E367E4097757"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -28.053 0 -2.055
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position 7.945 0 -0.174
+       }
+       ShapePoint "{69760D661EEDDC5E}" {
+        Position 37.001 0 19.37
+       }
+       ShapePoint "{69760D661EEDDC19}" {
+        Position 69.329 0 55.969
+       }
+       ShapePoint "{69760D661EEDDC35}" {
+        Position 67.502 0 106.025
+       }
+       ShapePoint "{69760D661EEDDCC2}" {
+        Position 45.241 0 136.997
+       }
+       ShapePoint "{69760D661EEDDC98}" {
+        Position -1.455 0 159.443
+       }
+       ShapePoint "{69760D661EEDDCAE}" {
+        Position -51.838 0 134.942
+       }
+       ShapePoint "{69760D661EEDDB44}" {
+        Position -90.48 0 81.968
+       }
+       ShapePoint "{69760D661EEDDB15}" {
+        Position -88.456 0 32.057
+       }
+       ShapePoint "{69760D661EEDDB2C}" {
+        Position -60.014 0 2.087
+       }
+       ShapePoint "{69760D661EEDDBF9}" {
+        Position -17.417 0 -2.251
+       }
+      }
+      IsClosedSpline 0
+      Width 12
+     }
+    }
+   }
+  }
+ }
+}
